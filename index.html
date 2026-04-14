@@ -1,24 +1,28 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduSite - Learn Web Development, Java and Database online.">
+
     <title>EduSite - Home</title>
 
-    <!-- Multiple CSS (still slow) -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/extra.css">
+    <link rel="stylesheet" href="css/style.min.css">
 
-    <!-- Multiple fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Oswald&family=Poppins&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
 
-    <!-- JS in head (blocking) -->
-    <script src="js/script.js"></script>
+    <script src="js/script.min.js" defer></script>
 </head>
 
 <body>
 
-<h1>Welcome to EduSite</h1>
+<header>
+    <h1>Welcome to EduSite</h1>
+</header>
 
-<nav>
+<nav aria-label="Main Navigation">
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
     <a href="courses.html">Courses</a>
@@ -26,12 +30,17 @@
     <a href="contact.html">Contact</a>
 </nav>
 
-<img src="images/1.jpg" width="700">
-<img src="images/2.jpg" width="700">
+<main>
+    <img src="images/1.jpg" alt="Online learning platform" loading="lazy" width="700" height="400">
+    <img src="images/2.jpg" alt="Students learning online" loading="lazy" width="700" height="400">
+    <p>This is a learning platform with multiple resources.</p>
+</main>
 
-<p>This is a learning platform with multiple resources.</p>
+<footer>
+    <p>© 2026 EduSite</p>
+</footer>
 
-<script src="js/animation.js"></script>
+<script src="js/animation.min.js" defer></script>
 
 </body>
 </html>
